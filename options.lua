@@ -519,6 +519,8 @@ terumet.options.ore_saw = {
         ["opw_events:stone_with_motillusion"] = 1,
         ['opw_events:stone_with_motillusion_dense'] = 1,
         ['techage:stone_with_baborium'] = 1,
+        ['magic_materials:stone_with_februm'] = 1,
+        ['magic_materials:stone_with_egerum'] = 1
     },
     -- Number of times basic ore saw can be used before breaking
     BASIC_USES = 40,

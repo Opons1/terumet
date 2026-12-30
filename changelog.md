@@ -1,5 +1,7 @@
 ## Terumetal mod changelog
 Newer versions listed first
+## Version 3.31
+* Add ore saw support to egerum and februm from magic_materials
 ## Version 3.3
 * Use the mod 'doc' to add a terumet category for tutorials(Will likely be revised later)
 * Add a function to register a node to be collectible via ore-saw
